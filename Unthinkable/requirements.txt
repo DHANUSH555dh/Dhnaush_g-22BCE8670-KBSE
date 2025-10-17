@@ -1,0 +1,7 @@
+flask
+langchain
+openai
+chromadb
+faiss-cpu
+PyPDF2
+sentence-transformers
